@@ -1,4 +1,6 @@
 ---
+sitemap: false   # template example page: kept, but hidden from search engines
+noindex: true
 permalink: /markdown/
 title: "Markdown"
 author_profile: true

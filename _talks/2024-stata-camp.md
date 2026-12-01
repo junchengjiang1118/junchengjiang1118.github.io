@@ -18,7 +18,7 @@ Here are the main topics of four classes, including lecture notes and code packa
 1. Lecture 1: STATA Basics and Data Operations <br>
 [Slides](../slides/Stata_camp_ch1.pdf)  and [code & materials](../files/Stata ch1.zip)
 2. Lecture 2: Descriptive Statistics and Visualization<br>
-[Slides](../slides/Stata_camp_ch2.pdf) and [code & materials](../files/Stata ch2.zip)
+[Slides](../slides/Stata_camp_ch2.pdf) and [code & materials](../files/Stata_ch2.zip)
 3. Lecture 3: Regression Analysis and Output<br>
 [Slides](../slides/Stata_camp_ch3.pdf) and [code & materials](../files/Stata ch3.zip)
 4. Lecture 4: Paper Replication (Chinese Journal)<br>

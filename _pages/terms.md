@@ -1,4 +1,6 @@
 ---
+sitemap: false   # template example page: kept, but hidden from search engines
+noindex: true
 permalink: /terms/
 title: "Terms and Privacy Policy"
 modified: 2016-06-06

@@ -240,6 +240,8 @@ defaults:
       type: posts
     values:
       layout: single
+      sitemap: false   # template example posts: hidden from search engines
+      noindex: true
       author_profile: true
       read_time: true
       comments: true
@@ -275,6 +277,8 @@ defaults:
       path: ""
       type: portfolio
     values:
+      sitemap: false   # template example portfolio: hidden from search engines
+      noindex: true
       layout: single
       author_profile: true
       share: true
