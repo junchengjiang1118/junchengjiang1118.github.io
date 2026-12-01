@@ -1,0 +1,111 @@
+/* ==========================================================================
+   Research list (Ongoing Work page): section headings, paper entries,
+   small link buttons and a collapsible abstract box.
+   ========================================================================== */
+
+.pubs {
+  max-width: 760px;
+  line-height: 1.55;
+
+  h2 {
+    font-size: 1.05em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $gray;
+    font-weight: 600;
+    margin: 2.4em 0 0.4em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid $lighter-gray;
+  }
+
+  h2:first-of-type { margin-top: 0.5em; }
+
+  .pubs-note {
+    font-size: $type-size-6;
+    color: $gray;
+    margin: 0 0 1em;
+  }
+}
+
+.paper {
+  padding: 1em 0;
+
+  .pubs h2 + & { padding-top: 0.3em; }
+
+  .title {
+    font-weight: 650;
+    font-size: 1.04em;
+    line-height: 1.35;
+    color: $dark-gray;
+    margin: 0 0 0.25em;
+  }
+
+  .authors,
+  .status {
+    font-size: 0.88em;
+    margin: 0 0 0.15em;
+  }
+
+  .authors { color: $text-color; }
+
+  .authors a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid $light-gray;
+
+    &:hover { color: $link-color; border-bottom-color: $link-color; }
+  }
+
+  .status { color: $gray; }
+  .status .label { color: $text-color; font-weight: 600; }
+
+  .links {
+    margin-top: 0.45em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35em;
+  }
+
+  .links a,
+  .abstract-toggle {
+    font-family: inherit;
+    font-size: 0.72em;
+    line-height: 1.55;
+    text-decoration: none;
+    color: $link-color;
+    border: 1px solid mix(#fff, $link-color, 75%);
+    border-radius: 4px;
+    padding: 0.14em 0.5em;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.15s;
+
+    &:hover { background: mix(#fff, $link-color, 90%); }
+  }
+
+  .abstract {
+    display: none;
+    margin-top: 0.7em;
+    padding: 0.8em 1em;
+    background: #fafafa;
+    border-left: 3px solid mix(#fff, $link-color, 60%);
+    border-radius: 0 6px 6px 0;
+    font-size: 0.88em;
+    color: $text-color;
+    line-height: 1.6;
+
+    &.open { display: block; }
+
+    p, ul { margin: 0 0 0.6em; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+  }
+
+  /* entries without buttons show their text directly */
+  .summary {
+    font-size: 0.9em;
+    color: $text-color;
+    margin: 0.2em 0 0;
+
+    p { margin: 0 0 0.5em; }
+  }
+}

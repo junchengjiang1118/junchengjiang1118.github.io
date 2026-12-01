@@ -1,4 +1,8 @@
 ---
+section: "Other Research Interests"
+order: 1
+short_title: "Gig Economy, Social Insurance and Taxation"
+show_text: true
 title: "Other topics"
 collection: recent interests
 permalink: /recent interests/Other topics

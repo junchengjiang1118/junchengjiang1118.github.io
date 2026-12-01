@@ -1,0 +1,58 @@
+---
+layout: archive
+title: "Ongoing work"
+permalink: /ongoing work/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% comment %}
+  Entries come from _publications/*.md. Front matter used here:
+    section    : heading the entry is listed under (see `sections` below)
+    order      : position within its section (smaller first)
+    short_title: title shown in the list (falls back to `title`)
+    coauthors  : "with ..." line, may contain links
+    status     : one-line status, e.g. "Preliminary draft"
+    show_text  : true = show the body text directly instead of an Abstract button
+  Set `hidden: true` to keep a file but leave it off this page.
+{% endcomment %}
+
+{% assign sections = "Working Papers|Work in Progress|Other Research Interests" | split: "|" %}
+
+<div class="pubs">
+{% if site.author.googlescholar %}
+  <p class="pubs-note">You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
+{% endif %}
+
+{% for section in sections %}
+  {% assign items = site.publications | where: "section", section | sort: "order" %}
+  {% if items.size > 0 %}
+  <h2>{{ section }}</h2>
+  {% for post in items %}{% unless post.hidden %}
+  <article class="paper">
+    <p class="title">{{ post.short_title | default: post.title }}</p>
+    {% if post.coauthors %}<p class="authors">with {{ post.coauthors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+    {% if post.status %}<p class="status"><span class="label">Status:</span> {{ post.status }}</p>{% endif %}
+    {% if post.show_text %}
+      <div class="summary">{{ post.content }}</div>
+    {% else %}
+      <div class="links">
+        <button class="abstract-toggle" type="button" onclick="toggleAbs(this)">Abstract</button>
+      </div>
+      <div class="abstract">{{ post.content }}</div>
+    {% endif %}
+  </article>
+  {% endunless %}{% endfor %}
+  {% endif %}
+{% endfor %}
+</div>
+
+<script>
+  function toggleAbs(btn) {
+    var abs = btn.closest('.paper').querySelector('.abstract');
+    if (!abs) { return; }
+    abs.classList.toggle('open');
+    btn.textContent = abs.classList.contains('open') ? 'Hide abstract' : 'Abstract';
+  }
+</script>

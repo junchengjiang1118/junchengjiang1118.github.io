@@ -1,12 +1,14 @@
 ---
+section: "Working Papers"
+order: 1
+short_title: "Taxpayer Status and Monopoly Markup in Vertical Industrial Structure"
+status: "Preliminary"
 title: "Working Paper: Taxpayer Status and Monopoly Markup in Vertical Industrial Structure(preliminary)"
 collection: ongoing work
 permalink: /ongoing work/2024-Ongoing research
 excerpt: 'This is a theoretical topic I followed recently and we hope to finish the initial version in 2025 summer.'
 date: 2025-06-01
 ---
-
-Taxpayer Status and Monopoly Markup in Vertical Industrial Structure(preliminary)
 
 We are striving to complete the initial version before 2025 summer.
 

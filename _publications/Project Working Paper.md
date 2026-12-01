@@ -1,4 +1,6 @@
 ---
+section: "Work in Progress"
+order: 1
 title: "Project Working Paper"
 collection: recent interests
 permalink: /recent interests/Project Working Paper
