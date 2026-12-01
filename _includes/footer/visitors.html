@@ -3,7 +3,7 @@
   Set `visitor_map.id` in _config.yml (the value after `d=` in the embed code);
   leave it blank to hide the map. The script loads only when the footer scrolls into view.
 {% endcomment %}
-{% if site.visitor_map.id %}
+{% if site.visitor_map.id and page.url == "/" %}
 <div class="page__footer-visitors" aria-label="Map of site visitors">
   <div class="page__footer-visitors-label"><i class="fas fa-globe-americas" aria-hidden="true"></i> Visitors</div>
   <div class="page__footer-visitors-slot"

@@ -1,4 +1,6 @@
 ---
+hidden: true   # not listed on the Teaching and Learning page (file kept)
+sitemap: false
 title: "Project Leader"
 collection: projects and research experience
 type: "projects and research experience"
