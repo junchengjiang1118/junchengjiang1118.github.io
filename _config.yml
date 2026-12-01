@@ -164,6 +164,7 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator   # template tooling, not part of the site
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -234,6 +235,11 @@ collections:
 
 # Defaults
 defaults:
+  # talk map (template feature, not linked): keep out of the sitemap
+  - scope:
+      path: "talkmap"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
