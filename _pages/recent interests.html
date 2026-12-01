@@ -1,7 +1,9 @@
 ---
 layout: archive
-title: "Ongoing work"
-permalink: /ongoing work/
+title: "Research"
+permalink: /research/
+redirect_from:
+  - "/ongoing work/"
 author_profile: true
 ---
 
@@ -13,12 +15,13 @@ author_profile: true
     order      : position within its section (smaller first)
     short_title: title shown in the list (falls back to `title`)
     coauthors  : "with ..." line, may contain links
+    links      : list of {label, url} buttons shown after Abstract
     status     : one-line status, e.g. "Preliminary draft"
     show_text  : true = show the body text directly instead of an Abstract button
   Set `hidden: true` to keep a file but leave it off this page.
 {% endcomment %}
 
-{% assign sections = "Working Papers|Work in Progress|Other Research Interests" | split: "|" %}
+{% assign sections = "Working Papers|Work in Progress|Past Projects|Other Research Interests" | split: "|" %}
 
 <div class="pubs">
 {% if site.author.googlescholar %}
@@ -39,6 +42,7 @@ author_profile: true
     {% else %}
       <div class="links">
         <button class="abstract-toggle" type="button" onclick="toggleAbs(this)">Abstract</button>
+        {% for link in post.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endfor %}
       </div>
       <div class="abstract">{{ post.content }}</div>
     {% endif %}

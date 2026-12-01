@@ -1,4 +1,6 @@
 ---
+hidden: true   # replaced by "Macro, IO and Trade.md" (file kept)
+sitemap: false
 section: "Other Research Interests"
 order: 1
 short_title: "Gig Economy, Social Insurance and Taxation"
