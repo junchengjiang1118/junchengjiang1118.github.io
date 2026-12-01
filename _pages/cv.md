@@ -18,7 +18,7 @@ Recent Interests
 ======
 * (Macro) Public, IO and Structural Labor
 
-My recent work focus on Value-added-tax chain and market power for vertical industry (Taxpayer Status, Market Power and Non-Neutraliy in VAT system) .
+My recent work focuses on Value-added-tax chain and market power for vertical industry (Taxpayer Status, Market Power and Non-Neutrality in VAT System) .
 
 <!-- note:
  <ul>{% for post in site.publications reversed %}
@@ -68,9 +68,9 @@ Talks and Presentations
   
 Public Goods for Learning
 ======
-  <ul>{% for post in site.teaching reversed %}
+  <ul>{% for post in site.teaching reversed %}{% unless post.hidden %}
     {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+  {% endunless %}{% endfor %}</ul>
   
 Service and leadership
 ======
