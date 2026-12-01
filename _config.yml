@@ -11,6 +11,7 @@ locale                   : "en-US"
 site_theme               : "air" # Currently available options are "default", "air"
 title                    : "Juncheng's Homepage"
 title_separator          : "-"
+home_title               : "Juncheng Jiang | Homepage"   # browser tab / search result title of the homepage only
 name                     : &name "Juncheng Jiang"
 description              : &description "Juncheng Jiang (江俊澄), M.A. student in Economics at Duke University. Research in public economics: tax reform, optimal taxation, income distribution and fiscal policy."
 url                      : https://www.junchengjiang.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
