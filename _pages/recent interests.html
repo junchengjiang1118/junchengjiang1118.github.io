@@ -18,6 +18,8 @@ author_profile: true
     links      : list of {label, url} buttons shown after Abstract
     status     : one-line status, e.g. "Preliminary draft"
     show_text  : true = show the body text directly instead of an Abstract button
+    thumbnail  : optional figure in /images/, shown on the right; hover to zoom
+                 (mouse) or tap to open full screen (touch). thumbnail_alt = alt text
   Set `hidden: true` to keep a file but leave it off this page.
 {% endcomment %}
 
@@ -33,7 +35,13 @@ author_profile: true
   {% if items.size > 0 %}
   <h2>{{ section }}</h2>
   {% for post in items %}{% unless post.hidden %}
-  <article class="paper">
+  <article class="paper{% if post.thumbnail %} has-thumb{% endif %}">
+    {% if post.thumbnail %}
+    <button class="paper-thumb" type="button" onclick="openFig(this)" aria-label="Enlarge figure">
+      <img src="{{ base_path }}/images/{{ post.thumbnail }}" alt="{{ post.thumbnail_alt | default: post.title | escape }}" loading="lazy">
+    </button>
+    {% endif %}
+    <div class="paper-body">
     <p class="title">{{ post.short_title | default: post.title }}</p>
     {% if post.coauthors %}<p class="authors">with {{ post.coauthors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
     {% if post.status %}<p class="status"><span class="label">Status:</span> {{ post.status }}</p>{% endif %}
@@ -46,10 +54,16 @@ author_profile: true
       </div>
       <div class="abstract">{{ post.content }}</div>
     {% endif %}
+    </div>
   </article>
   {% endunless %}{% endfor %}
   {% endif %}
 {% endfor %}
+</div>
+
+<div id="fig-lightbox" class="fig-lightbox" onclick="closeFig()" aria-hidden="true">
+  <span class="fig-close" aria-hidden="true">&times;</span>
+  <img alt="">
 </div>
 
 <script>
@@ -59,4 +73,21 @@ author_profile: true
     abs.classList.toggle('open');
     btn.textContent = abs.classList.contains('open') ? 'Hide abstract' : 'Abstract';
   }
+
+  /* touch screens: tap a thumbnail to open it full screen; mouse users get hover zoom from CSS */
+  function openFig(btn) {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) { return; }
+    var box = document.getElementById('fig-lightbox');
+    var src = btn.querySelector('img');
+    box.querySelector('img').src = src.src;
+    box.querySelector('img').alt = src.alt;
+    box.classList.add('open');
+    box.setAttribute('aria-hidden', 'false');
+  }
+  function closeFig() {
+    var box = document.getElementById('fig-lightbox');
+    box.classList.remove('open');
+    box.setAttribute('aria-hidden', 'true');
+  }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeFig(); } });
 </script>

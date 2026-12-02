@@ -109,3 +109,81 @@
     p { margin: 0 0 0.5em; }
   }
 }
+
+/* Optional figure thumbnail on the right of an entry.
+   Mouse: zooms in place on hover. Touch: tap opens .fig-lightbox. */
+.paper.has-thumb {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 1.2em;
+
+  .paper-body { flex: 1; min-width: 0; }
+}
+
+.paper-thumb {
+  flex: 0 0 170px;
+  width: 170px;
+  padding: 4px;
+  margin: 0.15em 0 0;
+  background: #fff;
+  border: 1px solid $lighter-gray;
+  border-radius: 6px;
+  cursor: zoom-in;
+  position: relative;
+  z-index: 1;
+  transform-origin: right top;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.2s;
+
+  img { display: block; width: 100%; height: auto; border-radius: 3px; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .paper-thumb:hover {
+    transform: scale(3.2);
+    z-index: 20;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .paper-thumb:active { border-color: $link-color; }
+}
+
+/* narrow screens: figure goes under the text */
+@media (max-width: 600px) {
+  .paper.has-thumb { flex-direction: column; }
+  .paper-thumb { order: 2; flex-basis: auto; width: 100%; max-width: 300px; margin-top: 0.6em; }
+}
+
+.fig-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 3vh 3vw;
+  box-sizing: border-box;
+  background: rgba(20, 24, 30, 0.85);
+  cursor: zoom-out;
+
+  &.open { display: flex; }
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  }
+
+  .fig-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    color: #fff;
+    font-size: 30px;
+    line-height: 1;
+  }
+}
