@@ -78,6 +78,7 @@ author_profile: true
   function openFig(btn) {
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) { return; }
     var box = document.getElementById('fig-lightbox');
+    if (box.parentNode !== document.body) { document.body.appendChild(box); }
     var src = btn.querySelector('img');
     box.querySelector('img').src = src.src;
     box.querySelector('img').alt = src.alt;
