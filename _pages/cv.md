@@ -29,11 +29,13 @@ My recent work focuses on Value-added-tax chain and market power for vertical in
 
 Work  experience
 ======
+* Spring 2027-: Graduate Research Fellow at Duke
+  * Research Assistant for Prof. Feliep Lobel
 * Fall 2023- 2026: Undergraduate Research Fellow
   * Duties includes:
      * Assisting in collating literature and proofreading working paper.  
      * Writing and organizing a part of the policy reports in a project.  
-     * Participating in _the Public Economics Seminars_ created by her and her coauthor.  
+     * Participating in _the Public Economics Seminars_ jonited with PKU and SWUFE.  
   * Supervisor: Prof. Xiaoxiao Wang
 
 * Nov. - Dec. 2024: Co-Instructor （STATA Training Camp)
