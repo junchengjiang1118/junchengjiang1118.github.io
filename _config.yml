@@ -25,6 +25,7 @@ author:
   # Biographic information
   avatar           : "BDAY23.jpg"
   name             : "Juncheng Jiang 江俊澄"
+  name_zh          : "江俊澄"   # shown in the Liu Jian Mao Cao font in the sidebar
   pronouns         : "He/His"  # example: 
   bio              : "Good things come to those who wait."
   location         : "Durham, North Carolina"

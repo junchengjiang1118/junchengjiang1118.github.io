@@ -15,7 +15,8 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.name_zh %}{% capture name_zh_html %}<span class="author__name-zh" lang="zh">{{ author.name_zh }}</span>{% endcapture %}{% endif %}
+    <h3 class="author__name">{% if author.name_zh %}{{ author.name | replace: author.name_zh, name_zh_html }}{% else %}{{ author.name }}{% endif %}</h3>
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>

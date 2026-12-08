@@ -258,3 +258,14 @@
     }
   }
 }
+
+/* Chinese name next to the English one */
+.author__name-zh {
+  font-family: 'Liu Jian Mao Cao', "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 400;
+  font-size: 1.3em;
+  line-height: 1;
+  margin-left: 0.15em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
