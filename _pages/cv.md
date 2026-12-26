@@ -30,7 +30,7 @@ My recent work focuses on Value-added-tax chain and market power for vertical in
 Work  experience
 ======
 * Spring 2027-: Graduate Research Fellow at Duke
-  * Research Assistant for Prof. Feliep Lobel
+  * Research Assistant for Prof. Felipe Lobel
 * Fall 2023- 2026: Undergraduate Research Fellow
   * Duties includes:
      * Assisting in collating literature and proofreading working paper.  
